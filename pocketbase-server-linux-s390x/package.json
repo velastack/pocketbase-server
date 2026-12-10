@@ -6,7 +6,7 @@
   "cpu": [
     "s390x"
   ],
-  "version": "0.43.0",
+  "version": "0.43.1",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
