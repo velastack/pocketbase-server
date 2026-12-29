@@ -6,7 +6,7 @@
   "cpu": [
     "arm"
   ],
-  "version": "0.43.3",
+  "version": "0.44.0",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
